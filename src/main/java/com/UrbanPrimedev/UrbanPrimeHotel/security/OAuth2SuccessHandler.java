@@ -68,7 +68,7 @@ public class OAuth2SuccessHandler implements AuthenticationSuccessHandler {
 
         
 
-        String redirectUrl = "http://localhost:3000/login?token=" + token;
+        String redirectUrl = "https://urban-prime-hotel-frontend-wwcn.vercel.app/login?token=" + token;
         response.sendRedirect(redirectUrl);
     }
 }
