@@ -62,9 +62,8 @@ public class SecurityConfig {
             )
 
             // Stateless session (JWT)
-            .sessionManagement(session ->
-                    session.sessionCreationPolicy(SessionCreationPolicy.STATELESS)
-            )
+           .sessionManagement(manager ->
+        manager.sessionCreationPolicy(SessionCreationPolicy.IF_REQUIRED))
 
             // Authentication Provider
             .authenticationProvider(authenticationProvider())
